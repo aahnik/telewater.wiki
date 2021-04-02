@@ -1,4 +1,4 @@
-# `telewater`
+# telewater
 
 Run the bot with the username and token obtained from @BotFather.
     
