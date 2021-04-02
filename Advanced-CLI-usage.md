@@ -18,6 +18,7 @@ $ telewater [OPTIONS]
 * `--help`: Show this message and exit.
 
 **Note:**
-- In the above help text, you see `env var` specified for some options. The value of those options can be set by using an environment variable (of the specified name), instead of passing as a command line argument.
-- You can write your enviroment variables for telewater inside a file called `.env` which lies in the same directory from which `telewater` command is invoked.
+- In the above help text, you see `env var` specified for some options. The value of those options can be set by using an environment variable (of the specified name), instead of passing as a command-line argument.
+- You can write your environment variables for telewater inside a file called `.env` which lies in the same directory from which the `telewater` command is invoked.
+
 
