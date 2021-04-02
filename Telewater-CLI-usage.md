@@ -2,7 +2,6 @@
 
 A telegram bot that applies watermark on images, gifs and videos.
 
-For detailed docs read : https://github.com/aahnik/telewater
 
 **Usage**:
 
