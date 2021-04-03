@@ -7,3 +7,4 @@ You have many ways to do this:
 Depending on how and where you want to run, you can write a small bash/python script to launch multiple instances.
 
 The `API_ID` and `API_HASH` are probably going to stay the same across all the instances. Each instance will have its own `BOT_TOKEN` and `BOT_USERNAME`.
+
