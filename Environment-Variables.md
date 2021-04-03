@@ -19,10 +19,21 @@ In UNIX you can use the `export` statement. Like,
 export VAR_NAME=VALUE
 ```
 
-Telewater supports the `.env` file. Just create a `.env` file in your current directory (from which you will be running the `telewater` command).
+### Easier ways
+
+#### Create a `.env` file
+
+Telewater reads the `.env` file from the directory from which it is invoked.
 
 Fill the `.env` file like this:
 
 ```txt
-
+API_ID=13.....1
+API_HASH=49111111ed8...........b09fb7dd1
+BOT_TOKEN=1452222220:AAG_...................tbssssQ8
+BOT_USERNAME=yourAwesomeName_bot
 ```
+
+#### Pass via CLI options
+
+As described in [CLI Usage](https://github.com/aahnik/telewater/wiki/Telewater-CLI-usage),  you can pass the value of these variables via the CLI options.
