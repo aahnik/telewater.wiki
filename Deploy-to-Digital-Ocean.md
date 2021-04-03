@@ -1,1 +1,3 @@
+To get a better understanding of `telewater` it is recommended that you read all other wiki pages before reading this one.
+
 coming soon...
