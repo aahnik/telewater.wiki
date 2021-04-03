@@ -12,26 +12,18 @@ Docker should be properly installed and running in your system.
 $ docker pull aahnik/telewater
 ```
 
-## Configure
-
-Put all your environment variables as described in [Telewater CLI usage](https://github.com/aahnik/telewater/wiki/Telewater-CLI-usage), in a file. Let's say `.env`
-
-The file looks somewhat like this:
-
-```txt
-API_ID=13.....1
-API_HASH=49111111ed8...........b09fb7dd1
-BOT_TOKEN=1452222220:AAG_...................tbssssQ8
-BOT_USERNAME=yourAwesomeName_bot
-```
-
 ## Run
 
-Now you can use the `docker run` command, and pass the `.env` file for the `--env-file` option.
+Write all your [environment variables](https://github.com/aahnik/telewater/wiki/Environment-Variables) in a file called `.env` and then use the `docker run` command to start the bot.
 
 ```shell
-$ docker run -it -d --env-file .env aahnik/telewater
+$ docker run -d --env-file .env aahnik/telewater
 ```
+
+Note:
+- the `-d` flag tells the docker command to run the container in detached mode.
+- the `--env-file` option passes the file `.env` for its variables to be used inside the container.
+
 
 ## Check
 
