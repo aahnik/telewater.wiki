@@ -17,10 +17,10 @@ Put all your environment variables as described in [Telewater CLI usage](https:/
 The file looks somewhat like this:
 
 ```txt
-API_ID=23.....1
-API_HASH=4929a9ed8...........b09fb7ac1
-BOT_TOKEN=1452222220:AAG_...................tbJz3Q8
-BOT_USERNAME=yourbotnamebot
+API_ID=13.....1
+API_HASH=49111111ed8...........b09fb7dd1
+BOT_TOKEN=1452222220:AAG_...................tbssssQ8
+BOT_USERNAME=yourAwesomeName_bot
 ```
 
 ## Run
