@@ -1,4 +1,4 @@
-You can have many ways to do this.
+You have many ways to do this:
 
 - Deploy to multiple servers.
 - Use a terminal multiplexer like [`screen`](https://www.gnu.org/software/screen/) to run `telewater` in separate virtual terminals.
