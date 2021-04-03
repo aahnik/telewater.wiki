@@ -54,7 +54,7 @@ Take a deep breath. Your dreams are now going to come true.
 
 ## Destroy the app
 
-For any reason, if you want to stop the app then you can destroy it. Under the settings tab, scroll to the bottom and click "Destroy"
+For any reason, if you want to stop the app then you can destroy it. Under the settings tab, scroll to the bottom and click "Destroy".
 
 ![image](https://user-images.githubusercontent.com/66209958/113475385-f286f900-9492-11eb-8a36-f9d237ff6de5.png)
 
