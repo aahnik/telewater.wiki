@@ -1,8 +1,6 @@
 It is assumed that you are familiar with basic `docker` commands.
 
-Make sure you have understood how `telewater` is run by passing certain variables via command-line options or by setting them as environment variables. 
-
-Read [Telewater CLI usage](https://github.com/aahnik/telewater/wiki/Telewater-CLI-usage) to learn about the telewater CLI.
+Make sure you have understood how `telewater` is run by passing certain variables via [command-line options](https://github.com/aahnik/telewater/wiki/Telewater-CLI-usage) or by setting them as [environment variables](https://github.com/aahnik/telewater/wiki/Environment-Variables). 
 
 ## Install
 
