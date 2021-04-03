@@ -52,10 +52,10 @@ Take a deep breath. Your dreams are now going to come true.
 ![app-health-good](https://user-images.githubusercontent.com/66209958/113475352-b5226b80-9492-11eb-83a3-b777b07f6cee.png)
 
 
-## Stop the app
+## Destroy the app
 
-For any reason, if you want to stop the app (Digital Ocean will not bill you anymore) then you can destroy it. Under the settings tab, scroll to the bottom and click "Destroy"
+For any reason, if you want to stop the app then you can destroy it. Under the settings tab, scroll to the bottom and click "Destroy"
 
 ![image](https://user-images.githubusercontent.com/66209958/113475385-f286f900-9492-11eb-8a36-f9d237ff6de5.png)
 
-And yeah! Thats the end of the story.
+And yeah! That's the end of the story.
