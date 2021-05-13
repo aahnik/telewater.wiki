@@ -23,6 +23,6 @@ Example:
 docker run -v /path/to/bots.yml:/app/bots.yml --env-file .env -it aahnik/telewater
 ```
 
-If you have installed `telewater` on your host machine via `pip`, then you can just download and run this script [`entrypoint.py`](https://github.com/aahnik/telewater/blob/main/entrypoint.py). The script must lie in the same directory as your `.env` and `bots.yml`
+If you have installed `telewater` on your host machine via `pip`, then you can just download and run this script [`entrypoint.py`](https://github.com/aahnik/telewater/blob/main/entrypoint.py). The script must lie in the same directory as your `.env` and `bots.yml`.
 
  
