@@ -1,10 +1,21 @@
-You have many ways to do this:
+Multiple instances in the same server can be run using a terminal multiplexer like [`gnu-screen`](https://www.gnu.org/software/screen/).
 
-- Deploy to multiple servers.
-- Use a terminal multiplexer like [`screen`](https://www.gnu.org/software/screen/) to run `telewater` in separate virtual terminals.
-- Run multiple docker containers from the same image.
+You can define a file called `bots.yml` with the username and token of the bot written in it like this:
 
-Depending on how and where you want to run, you can write a small bash/python script to launch multiple instances.
+```yaml
+username: token
+username2: token2
+# ...
+```
 
-The `API_ID` and `API_HASH` are probably going to stay the same across all the instances. Each instance will have its own `BOT_TOKEN` and `BOT_USERNAME`.
+## Docker
 
+If you are running using the [docker method](https://github.com/aahnik/telewater/wiki/Install-and-run-using-docker), just [mount](https://docs.docker.com/storage/bind-mounts/) this `bots.yml` file into the container.
+
+Example:
+
+```shell
+docker run -v /path/to/bots.yml:/app/bots.yml --env-file .env -it aahnik/telewater
+```
+
+If you have installed `telewater` via `pip`, then you can just download and run this script [`entrypoint.py`](/entrypoint.py) 
